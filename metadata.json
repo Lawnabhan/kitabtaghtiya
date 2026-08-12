@@ -1,0 +1,6 @@
+{
+  "name": "تحويل استدعاءات وطلب كتب تغطية من المحكمة بطريقة سهلة",
+  "description": "إهداء من مجموعة فرسان العدالة لكل الزملاء - إعداد وتصميم المحاميان محمد نبهان و براءة النسور",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
